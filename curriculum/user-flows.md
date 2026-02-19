@@ -45,6 +45,8 @@ flowchart TD
     B_EXTRA --> DONE
     UPGRADE --> DONE
 
+    click FOUNDATION "foundation/01-platform-overview.md" "Start with Foundation modules"
+
     style A fill:#e8f4f8,stroke:#2196F3
     style B fill:#fce4ec,stroke:#E91E63
     style C fill:#f3e5f5,stroke:#9C27B0
@@ -136,6 +138,19 @@ flowchart LR
     Admin --> SDLC
     SDLC -.-> Optional
 
+    click M1 "foundation/01-platform-overview.md" "Module 1"
+    click M2 "foundation/02-navigation-essentials.md" "Module 2"
+    click M3 "foundation/03-blitzy-workflow.md" "Module 3"
+    click M4 "prompt-engineering/04-prompt-fundamentals.md" "Module 4"
+    click M6 "prompt-engineering/06-generation-prompts.md" "Module 6"
+    click M7 "prompt-engineering/07-template-library.md" "Module 7"
+    click M10 "agent-action-plans/10-aap-review.md" "Module 10"
+    click M14 "administration/14-teams-roles-permissions.md" "Module 14"
+    click M15 "administration/15-usage-metering.md" "Module 15"
+    click M16 "sdlc-integration/16-development-workflow.md" "Module 16"
+    click M19 "sdlc-integration/19-project-guides.md" "Module 19"
+    click M22 "advanced/22-optimization-scaling.md" "Module 22"
+
     style M6 fill:#fff3e0,stroke:#FF9800
     style M10 fill:#fff3e0,stroke:#FF9800
     style M22 fill:#f5f5f5,stroke:#9E9E9E,stroke-dasharray: 5 5
@@ -197,6 +212,27 @@ flowchart LR
     SDLC --> Advanced
     Advanced -.-> Optional
 
+    click M1 "foundation/01-platform-overview.md" "Module 1"
+    click M2 "foundation/02-navigation-essentials.md" "Module 2"
+    click M3 "foundation/03-blitzy-workflow.md" "Module 3"
+    click M4 "prompt-engineering/04-prompt-fundamentals.md" "Module 4"
+    click M5 "prompt-engineering/05-ingestion-prompts.md" "Module 5"
+    click M6 "prompt-engineering/06-generation-prompts.md" "Module 6"
+    click M7 "prompt-engineering/07-template-library.md" "Module 7"
+    click M8 "technical-specifications/08-understanding-tech-specs.md" "Module 8"
+    click M9 "technical-specifications/09-reviewing-refining-specs.md" "Module 9"
+    click M10 "agent-action-plans/10-aap-review.md" "Module 10"
+    click M11 "agent-action-plans/11-aap-refinement.md" "Module 11"
+    click M12 "administration/12-integration-setup.md" "Module 12"
+    click M13 "administration/13-environment-configuration.md" "Module 13"
+    click M16 "sdlc-integration/16-development-workflow.md" "Module 16"
+    click M17 "sdlc-integration/17-epic-to-pr.md" "Module 17"
+    click M18 "sdlc-integration/18-code-review-iteration.md" "Module 18"
+    click M19 "sdlc-integration/19-project-guides.md" "Module 19"
+    click M20 "advanced/20-advanced-prompt-patterns.md" "Module 20"
+    click M21 "advanced/21-multi-repo-projects.md" "Module 21"
+    click M22 "advanced/22-optimization-scaling.md" "Module 22"
+
     style M21 fill:#f5f5f5,stroke:#9E9E9E,stroke-dasharray: 5 5
     style M22 fill:#f5f5f5,stroke:#9E9E9E,stroke-dasharray: 5 5
 ```
@@ -241,6 +277,22 @@ flowchart LR
     Prompts --> SpecsAAP
     SpecsAAP --> Admin
     Admin --> SDLC
+
+    click M1 "foundation/01-platform-overview.md" "Module 1"
+    click M2 "foundation/02-navigation-essentials.md" "Module 2"
+    click M3 "foundation/03-blitzy-workflow.md" "Module 3"
+    click M4 "prompt-engineering/04-prompt-fundamentals.md" "Module 4"
+    click M5 "prompt-engineering/05-ingestion-prompts.md" "Module 5"
+    click M6 "prompt-engineering/06-generation-prompts.md" "Module 6"
+    click M7 "prompt-engineering/07-template-library.md" "Module 7"
+    click M8 "technical-specifications/08-understanding-tech-specs.md" "Module 8"
+    click M10 "agent-action-plans/10-aap-review.md" "Module 10"
+    click M12 "administration/12-integration-setup.md" "Module 12"
+    click M14 "administration/14-teams-roles-permissions.md" "Module 14"
+    click M16 "sdlc-integration/16-development-workflow.md" "Module 16"
+    click M17 "sdlc-integration/17-epic-to-pr.md" "Module 17"
+    click M18 "sdlc-integration/18-code-review-iteration.md" "Module 18"
+    click M19 "sdlc-integration/19-project-guides.md" "Module 19"
 
     style M5 fill:#fff3e0,stroke:#FF9800
     style M8 fill:#fff3e0,stroke:#FF9800
@@ -349,6 +401,19 @@ flowchart TD
     style S1 fill:#e3f2fd,stroke:#1565C0
     style S2 fill:#e3f2fd,stroke:#1565C0
     style S3 fill:#e3f2fd,stroke:#1565C0
+    click S1 "administration/12-integration-setup.md" "Module 12"
+    click S2 "administration/13-environment-configuration.md" "Module 13"
+    click S3 "administration/14-teams-roles-permissions.md" "Module 14"
+    click I1 "prompt-engineering/05-ingestion-prompts.md" "Module 5"
+    click I2 "technical-specifications/08-understanding-tech-specs.md" "Module 8"
+    click I3 "technical-specifications/09-reviewing-refining-specs.md" "Module 9"
+    click G1 "prompt-engineering/04-prompt-fundamentals.md" "Modules 4, 6, 7"
+    click G2 "agent-action-plans/10-aap-review.md" "Module 10"
+    click G3 "agent-action-plans/11-aap-refinement.md" "Module 11"
+    click G5 "foundation/03-blitzy-workflow.md" "Module 3"
+    click R1 "sdlc-integration/18-code-review-iteration.md" "Module 18"
+    click H1 "sdlc-integration/19-project-guides.md" "Module 19"
+
     style G4 fill:#fff9c4,stroke:#F9A825
     style R2 fill:#fff9c4,stroke:#F9A825
     style R3 fill:#e8f5e9,stroke:#4CAF50
